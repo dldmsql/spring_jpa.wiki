@@ -265,6 +265,8 @@ class JwtAuthFilter extends GenericFilterBean {
 ````
 * 토큰 검증이 통과되면, 토큰으로부터 고유 식별자 값 ( email )을 받아오고, 이를 새로운 user로 생성한다. <br/> 그 후, securityContextHolder.getContext()에 Authentication 객체를 등록한다.
 
-아래는 데모 화면 캡처이다.
+아래는 데모 화면 캡처이다. <br/>
 웹 브라우저와 postman 모두 간편 로그인을 거친 뒤, 토큰을 통해 다른 기능에 접근 가능하다.
 ![image](https://user-images.githubusercontent.com/61505572/176627565-341fd308-7641-4b9d-b277-fed8977c28f2.png)
+
+[간편로그인](https://velog.io/@jkijki12/Spring-Boot-OAuth2-JWT-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EB%A6%AC%EA%B8%B0) | [Claim](https://yeon-blog.tistory.com/3) | [Spring security](https://cjw-awdsd.tistory.com/45) 참고
